@@ -1,0 +1,15 @@
+# Passwords
+.env
+
+# Virtual environment
+.venv/
+
+# Raw data (download again with the download script)
+data/
+
+# Python and pytest temporary files
+__pycache__/
+.pytest_cache/
+
+# Editor settings
+.vscode/

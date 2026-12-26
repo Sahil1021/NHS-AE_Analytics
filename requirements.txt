@@ -1,0 +1,22 @@
+# Download
+requests==2.34.2
+beautifulsoup4==4.15.0
+
+# Clean
+pandas==3.1.2
+
+# Databases
+pymongo==4.20.3
+SQLAlchemy==2.1.10
+psycopg2-binary==2.9.13
+python-dotenv==1.2.5
+
+# Map and charts
+geopandas==1.2.1
+matplotlib==3.11.2
+
+# Forecast
+statsmodels==0.15.0
+
+# Tests
+pytest==9.2.0
