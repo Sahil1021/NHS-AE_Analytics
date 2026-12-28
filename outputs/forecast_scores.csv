@@ -1,0 +1,4 @@
+model,mape_percent
+SARIMA,5.0
+Seasonal naive,6.9
+Holt-Winters,9.85

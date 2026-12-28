@@ -4,6 +4,7 @@ beautifulsoup4==4.15.0
 
 # Clean
 pandas==3.1.2
+python-calamine==0.11.0
 
 # Databases
 pymongo==4.20.3
